@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bardiyah": {
+      "type": "http",
+      "url": "https://bardiyah.com/mcp"
+    }
+  }
+}
