@@ -30,7 +30,7 @@ If the connector offers the person's performance memory (what has worked in thei
 
 Create it with the title, the video type and the platforms if known. Send no rating yet: a rating of a title alone is a guess.
 
-The result carries **the person's writing settings**: how they lay out sections, whether they want the opening marked, whether to classify the script, and any closing section they want. These are the person's own choices. They override every default in this skill.
+The result lists **the person's saved writing preferences**, the ones they chose in Bardiyah's writing settings: dialect, style, how they lay out sections, whether they want the opening marked, whether to classify the script, and any closing section they want. Treat them as the person's preferences, like anything they would tell you themselves, and use them in place of the default structure below. A request the person makes in the conversation comes first.
 
 ## 5. Write the sections
 
@@ -48,7 +48,7 @@ Write for the ear: short sentences, spoken rhythm, cues for visuals in *italic* 
 
 ## 6. Opening and classification (when asked)
 
-When the settings or the connector ask for it:
+When the person's preferences include it:
 
 - Classify the script with exactly one key from each list the connector gives. Never invent a key. Use «other» only when nothing fits, and say why.
 - Copy the opening word for word from the start of the first section, at most 5 lines, and send it with the sections, not with the title.
@@ -59,7 +59,7 @@ When the settings or the connector ask for it:
 - The rating is your own judgement, from 1 to 10, with a short reason. Bardiyah stores what you send and never works it out itself.
 - Send it with the content, and revise it as the script grows.
 - Leaving it out keeps the current rating. A rating already on a script may have been typed by the person, so only change it after re-reading the script or when asked.
-- If the connector or the settings ask for a closing rating section, add it last, in the exact shape they describe, with the same number as the rating you send.
+- If the person's preferences include a closing rating section, add it last, in the person's dialect, with the same number as the rating you send.
 
 ## 8. Finish
 
