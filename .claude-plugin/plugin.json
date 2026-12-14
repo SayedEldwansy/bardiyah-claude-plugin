@@ -1,0 +1,25 @@
+{
+  "name": "bardiyah",
+  "displayName": "Bardiyah",
+  "version": "1.0.0",
+  "description": "Connect Claude to your Bardiyah workspace: capture content ideas, write video scripts section by section, plan shoot days, schedule posts on your content calendar and manage your bio page, in Arabic and English.",
+  "author": {
+    "name": "Bardiyah Technologies",
+    "url": "https://bardiyah.com"
+  },
+  "homepage": "https://bardiyah.com",
+  "license": "MIT",
+  "keywords": [
+    "content-creation",
+    "video-scripts",
+    "content-calendar",
+    "youtube",
+    "arabic",
+    "production-planning"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://bardiyah.com/mcp-server",
+  "supportUrl": "https://bardiyah.com/contact",
+  "privacyPolicyUrl": "https://bardiyah.com/en/privacy-policy",
+  "termsOfServiceUrl": "https://bardiyah.com/en/terms-of-service"
+}
