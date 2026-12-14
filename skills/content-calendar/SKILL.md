@@ -1,6 +1,6 @@
 ---
 name: content-calendar
-description: Plan and manage posts on the Bardiyah content calendar, including main videos, short clips, images, carousels, stories and text posts, with captions, hashtags, descriptions, calls to action and media. Use when the person wants to schedule a post, plan a posting calendar, «جدول المنشورات», write captions or hashtags, build a carousel, or attach media to a post.
+description: Plan and manage posts on the Bardiyah content calendar, including main videos, short clips, images, carousels, stories and text posts, with captions, hashtags, descriptions, calls to action and media links. Use when the person wants to schedule a post, plan a posting calendar, «جدول المنشورات», write captions or hashtags, build a carousel, or add a media link to a post.
 ---
 
 # The Bardiyah content calendar
@@ -31,14 +31,13 @@ Every post has one type: a main video, a short clip, an image, a carousel, a sto
 
 ## Classification and saved texts (when offered)
 
-- If the connector asks to classify a post without a script, use exactly one key from each list it gives, as for scripts.
-- If the connector offers the person's saved hashtag groups and ready texts, use them when the person asks for «my hashtags» or a text they saved, instead of inventing new ones.
+- If the person's preferences include classifying posts, use exactly one key from each list Bardiyah gives, as for scripts.
+- If Bardiyah has the person's saved hashtag groups and ready texts, use them when the person asks for «my hashtags» or a text they saved, instead of inventing new ones.
 
 ## Media
 
-- Media already online (a YouTube or Drive link) is added as a link.
-- Files from the person's computer: add the post first, then prepare the upload, run the commands where the files are, and confirm the upload. Never show the commands or their links to the person.
-- If you cannot run commands where the files are, as in a chat without access to them, say so and suggest adding the files in Bardiyah or sharing a link.
+- Media already online (a YouTube or Drive link the person gives you) is added to the post as a link.
+- Files from the person's computer are added by the person in Bardiyah itself. Save the post first, then tell them to open it on the content calendar and add the files there. This plugin never uploads files.
 
 ## Finish
 
